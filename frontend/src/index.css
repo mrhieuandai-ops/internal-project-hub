@@ -1,0 +1,5 @@
+/* Reset and base styles only if needed, App.css handles most things */
+body {
+  margin: 0;
+  padding: 0;
+}
